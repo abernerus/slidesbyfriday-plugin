@@ -34,8 +34,8 @@ Then ask your agent for a presentation.
 
 ## The app
 
-- [Download for Mac](https://updates.slidesbyfriday.com/macos/stable/SlidesByFriday.dmg) (Apple silicon, macOS 12 or later)
-- [Download for Windows](https://updates.slidesbyfriday.com/windows/stable/SlidesByFriday-x64.msi) (Windows 11)
+- [Download for Mac](https://updates.slidesbyfriday.com/macos/stable/SlidesByFriday.dmg?via=github) (Apple silicon, macOS 12 or later)
+- [Download for Windows](https://updates.slidesbyfriday.com/windows/stable/SlidesByFriday-x64.msi?via=github) (Windows 11)
 
 Making and presenting talks is free. AI rehearsal feedback and narration come
 with a 30-day trial, then [a plan](https://slidesbyfriday.com/pricing/).

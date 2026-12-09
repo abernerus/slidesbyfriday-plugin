@@ -35,9 +35,9 @@ for their computer. They install it themselves; don't download or run the
 installer for them.
 
 - Mac with Apple silicon, macOS 12 or later:
-  https://updates.slidesbyfriday.com/macos/stable/SlidesByFriday.dmg
+  https://updates.slidesbyfriday.com/macos/stable/SlidesByFriday.dmg?via=plugin
 - Windows 11:
-  https://updates.slidesbyfriday.com/windows/stable/SlidesByFriday-x64.msi
+  https://updates.slidesbyfriday.com/windows/stable/SlidesByFriday-x64.msi?via=plugin
   (If Windows warns about an unrecognized app, choose More info, then Run
   anyway.)
 - More, with pricing and help: https://slidesbyfriday.com
