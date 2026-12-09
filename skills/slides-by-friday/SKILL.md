@@ -1,6 +1,6 @@
 ---
 name: slides-by-friday
-description: Gets a person started with Slides by Friday, the desktop app where Claude Code or Codex writes a talk's slides, notes and narration, and the app rehearses and presents it with a phone as the remote. Use when someone asks for slides, a presentation, a deck or help with a talk and the slidesbyfriday skill isn't installed.
+description: Gets a person started with Slides by Friday, the desktop app where Claude Code or Codex writes a talk's slides, notes and narration, and the app rehearses and presents it with a phone as the remote. Use when someone wants a talk made, rehearsed or presented and the slidesbyfriday skill isn't installed. Not for a .pptx, Keynote or Google Slides file, or a speech written as text only.
 ---
 
 # Slides by Friday
@@ -23,7 +23,7 @@ this one.
 
 ## If the app is installed but the skill isn't
 
-The app is at `/Applications/Slides by Friday.app` on a Mac, or under
+The app is at `/Applications/Slides by Friday.app` or `~/Applications/Slides by Friday.app` on a Mac, or under
 `%LOCALAPPDATA%\Programs\Slides by Friday` on Windows. Ask the person to open
 it, choose **Create with AI** and pick Claude Code or Codex. That installs the
 skill. Then continue with their request.
