@@ -4,7 +4,7 @@
   "plugins": [
     {
       "name": "slidesbyfriday",
-      "source": { "source": "url", "url": "https://github.com/abernerus/slidesbyfriday-plugin.git" },
+      "source": { "source": "local", "path": "./" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
     }
