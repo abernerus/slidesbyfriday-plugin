@@ -32,6 +32,11 @@ npx skills add abernerus/slidesbyfriday-plugin
 
 Then ask your agent for a presentation.
 
+In Claude Code, `/sbf open` links the chat to its presentation: Slides by
+Friday then continues that chat in its AI panel. Codex has no slash commands;
+in the app, Find earlier chats picks up a Codex chat that worked in the
+presentation's folder.
+
 ## The app
 
 - [Download for Mac](https://updates.slidesbyfriday.com/macos/stable/SlidesByFriday.dmg?via=github) (Apple silicon, macOS 12 or later)
